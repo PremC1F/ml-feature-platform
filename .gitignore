@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.log
+.pytest_cache/
+.coverage
+mlruns/
+feast/data/online_store.db
+*.pkl
+*.joblib
+models/**/*.pkl
+models/**/*.joblib
